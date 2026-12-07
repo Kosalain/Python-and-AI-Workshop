@@ -1,0 +1,18 @@
+PS C:\AI-Core\Day-01> python 3_groq_chat.py
+Chat Turn 1:
+Use a `for` loop to iterate over each element of the list, and inside the loop you can work with the current item (e.g., print it). The loop automatically moves from the first element to the last.  
+
+```python
+items = ['apple', 'milk', 'rice', 'maggi', 'mushroom', 'chat-masala']
+for item in items:
+    print(item)
+```
+Chat Turn 2 (remembers Turn 1):
+Check each element inside the loop with `str.startswith('m')` and print it only when the test is true. This filters the list so you see just the items that begin with the letter “m”.
+
+```python
+items = ['apple', 'milk', 'rice', 'maggi', 'mushroom', 'chat-masala']
+for item in items:
+    if item.startswith('m'):
+        print(item)
+```

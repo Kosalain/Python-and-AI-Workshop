@@ -1,0 +1,37 @@
+PS C:\AI-Core\Day-01> $env:GROQ_API_KEY = [System.Net.NetworkCredential]::new('', (Read-Host 'Enter your Groq API key' -AsSecureString)).Password
+Enter your Groq API key: ********************************************************
+PS C:\AI-Core\Day-01> python request_api.py
+Status Code: 200
+{
+    "id": "chatcmpl-49e494e9-4e0d-487d-8a9d-04734ee5eade",
+    "object": "chat.completion",
+    "created": 1796635045,
+    "model": "qwen/qwen3.8-27b",
+    "choices": [
+        {
+            "index": 0,
+            "message": {
+                "role": "assistant",
+				"content": "Imagine you are trying to translate a sentence from English to Spanish.\n\n**The Old Way (RNNs/Sequence Models):**\nImagine an assembly line where workers pass a bucket forward. Each worker can only see what\u2019s in the bucket and what the previous worker told them. If the sentence is long, the information at the start gets \"forgotten\" or distorted by the time it reaches the end. This is slow and error-prone.\n\n**The Transformer Way:**\nInstead of an assembly line, imagine a **round table**. Everyone at the table can see **all** the other people at the same time. No matter where you sit, you can look directly at anyone else. This allows you to understand context much better and faster.\n\nHere\u2019s the Transformer broken down into simple pieces:\n\n### 1. **Attention Mechanism (The \"Spotlight\")**\nThis is the heart of the Transformer.\n- When reading a sentence like *\"The animal didn\u2019t cross the street because **it** was too tired,\"* your brain knows \"it\" refers to \"the animal,\" not \"the street.\"\n- A Transformer uses **Attention** to figure out which words are most important for other words. It puts a \"spotlight\" on relevant words. So, when it processes \"it,\" it strongly \"pays attention\" to \"animal\" and ignores \"street.\"\n\n### 2. **Parallel Processing (Speed)**\n- Old models (RNNs) had to process words one by one, like reading a book page by page.\n- Transformers can look at **all** the words in a sentence at once. This makes them incredibly fast to train and use, especially on powerful computers.\n\n### 3. **Embeddings (Turning Words into Numbers)**\n- Computers don\u2019t understand words. They understand numbers.\n- Transformers convert words into mathematical vectors (long lists of numbers) that capture meaning. For example, \"king\" and \"queen\" have similar number patterns because they\u2019re related concepts.\n\n### 4. **Encoding and Decoding**\n- **Encoder**: Takes in the input (e.g., English sentence), understands its meaning and structure, and creates a \"summary\" of the context.\n- **Decoder**: Uses that summary to generate the output (e.g., Spanish sentence) word by word, while also using attention to check back against the original input.\n\n### Why is this such a big deal?\n- **Context**: It handles long sentences better because it doesn\u2019t forget earlier words.\n- **Speed**: It\u2019s much faster to train because it can process all data in parallel.\n- **Versatility**: Once trained, the same model can do translation, summarization, question answering, and more, because it has learned deep patterns of language.\n\n### In One Sentence:\nA **Transformer** is a system that understands language by looking at all parts of a sentence at once and using **\"Attention\"** to figure out which words are most important to each other.\n\nThis architecture is why you can have AI like me chatting with you right now! \ud83d\ude0a"
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+        }
+    ],
+    "usage": {
+        "queue_time": 0.108688319,
+        "prompt_tokens": 30,
+        "prompt_time": 0.00247484,
+        "completion_tokens": 639,
+        "completion_time": 1.227067014,
+        "total_tokens": 669,
+        "total_time": 1.229541854
+    },
+    "usage_breakdown": null,
+    "system_fingerprint": "fp_424cb89518",
+    "x_groq": {
+        "id": "req_01m97wpahtefsa5hfpab9cera6",
+        "seed": 650991578
+    },
+    "service_tier": "on_demand"
+}
