@@ -56,6 +56,11 @@ Learning Outcomes
 - Sending direct API requests.
 - Handling API responses.
 
+Status
+
+All four Day-01 programs completed successfully.
+
+
 
 #Day-02  Support Ticket Classification
 
@@ -110,6 +115,7 @@ Files
 - run_tests.py
 - test_results.txt
 
-Status
+
 
 All four Day-01 programs completed successfully.
+
