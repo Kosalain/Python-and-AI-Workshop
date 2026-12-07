@@ -1,0 +1,19 @@
+PS C:\AI-Core\Day-01> python 2_groq_message_response.py
+Call 1 (list):
+A Python list is an ordered collection of items that can hold many values—such as numbers, strings, or even other lists—inside a single variable. Lists are mutable, meaning you can add, remove, or change elements after the list is created.
+
+```python
+fruits = ["apple", "banana", "cherry"]   # a list of three fruit names
+print(fruits[1])   # outputs: banana
+```
+----------------------------------------
+Call 2 (dictionary - independent):
+A Python dictionary is a collection that stores data as key‑value pairs, letting you look up a value quickly by its unique key. It’s written with curly braces `{}` and uses a colon to separate each key from its value.  
+
+**Example:**
+
+```python
+phone_book = {"Alice": "555‑1234", "Bob": "555‑5678"}
+print(phone_book["Alice"])   # Output: 555-1234
+```
+----------------------------------------
