@@ -1,0 +1,45 @@
+ZERO-SHOT RESULTS
+Billing
+Technical Support
+Account Access
+Shipping
+Refund
+
+FEW-SHOT RESULTS
+Billing
+Technical Support
+Account Access
+Shipping
+Refund
+
+JSON RESULTS
+{
+  "ticket": "I was charged twice for my monthly subscription.",
+  "category": "Billing",
+  "confidence": "high"
+}
+{
+  "ticket": "The application crashes whenever I open it.",
+  "category": "Technical Support",
+  "confidence": "high"
+}
+{
+  "ticket": "I forgot my password and cannot log in to my account.",
+  "category": "Account Access",
+  "confidence": "high"
+}
+{
+  "ticket": "My order has not arrived even though the delivery date has passed.",
+  "category": "Shipping",
+  "confidence": "high"
+}
+{
+  "ticket": "I received a damaged product and would like my money back.",
+  "category": "Refund",
+  "confidence": "high"
+}
+
+FINAL SCORES
+Zero-shot: 5/5
+Few-shot: 5/5
+Valid JSON: 5/5
