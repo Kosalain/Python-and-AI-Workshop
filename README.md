@@ -1,5 +1,4 @@
-#Day-01 
-Python and Groq API
+#Day-01  Python and Groq API
 
 Overview
 
@@ -56,6 +55,60 @@ Learning Outcomes
 - Understanding independent and multi-turn conversations.
 - Sending direct API requests.
 - Handling API responses.
+
+
+#Day-02  Support Ticket Classification
+
+Objective
+
+To classify customer support tickets using Zero-shot and Few-shot prompting and evaluate structured JSON responses.
+
+Question 1 – Test Tickets
+
+Created five fictional support tickets with the correct categories:
+
+- Billing
+- Technical Support
+- Account Access
+- Shipping
+- Refund
+
+Question 2 – Prompt Comparison
+
+Compared Zero-shot and Few-shot prompting using the same five test tickets and the same AI model settings.
+
+Question 3 – JSON Output
+
+Used a JSON prompt to classify all five support tickets and checked the validity of the responses.
+
+Question 4 – Final Results
+
+Evaluation| Score
+Zero-shot| 5/5
+Few-shot| 5/5
+Valid JSON| 5/5
+
+Model and Settings
+
+- Model: qwen/qwen3.8-27b
+- Temperature: 0
+
+Limitation
+
+The classifier may sometimes assign an incorrect category when a customer message is unclear or contains multiple issues.
+
+Conclusion
+
+Both prompting methods correctly classified all five tickets. All five JSON responses were valid.
+
+Files
+
+- question1_tickets.md
+- question2_prompt_comparison.md
+- question3_json_results.md
+- question4_submission.md
+- run_tests.py
+- test_results.txt
 
 Status
 
