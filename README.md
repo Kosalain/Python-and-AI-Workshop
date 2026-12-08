@@ -116,6 +116,37 @@ Files
 - test_results.txt
 
 
+#Day-03    Retrieval-Augmented Generation (RAG)
+
+Status: Completed
+
+Tasks Completed:
+
+1. Loaded Qwen LLM.
+2. Explored No-RAG responses and identified missing evidence.
+3. Chunked policy documents and compared chunking methods.
+4. Compared keyword-based and vector-based retrieval using MiniLM.
+5. Compared retrieval results using different TOP_K settings (1 and 2).
+6. Evaluated the impact of additional context on generated answers.
+
+Technologies Used:
+
+- Python
+- Qwen LLM
+- MiniLM
+- Retrieval-Augmented Generation (RAG)
+- Kaggle Notebook
+- GPU (T4)
+
+Learning Outcomes:
+
+- Understood the RAG workflow.
+- Learned document chunking and information retrieval.
+- Compared keyword and vector similarity search.
+- Understood the importance of relevant evidence and grounding in AI-generated answers.
+- Explored how retrieval settings affect answer qualit
+
+
 
 
 ``
