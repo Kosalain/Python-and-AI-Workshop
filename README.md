@@ -1,4 +1,4 @@
-#Day-01  Python and Groq API
+#Day-01    Python and Groq API
 
 Overview
 
@@ -62,7 +62,7 @@ All four Day-01 programs completed successfully.
 
 
 
-#Day-02  Support Ticket Classification
+#Day-02    Support Ticket Classification
 
 Objective
 
@@ -115,6 +115,11 @@ Files
 - run_tests.py
 - test_results.txt
 
+Status
+
+Completed
+
+
 
 #Day-03    Retrieval-Augmented Generation (RAG)
 
@@ -159,18 +164,20 @@ Status
 
 Completed
 
-#Day-04    Tool Calling & Model Context Protocol (MCP)
+
+
+#Day-04     Tool Calling & Model Context Protocol (MCP)
 
 Overview
 
-This assignment is based on Tool Calling and Model Context Protocol (MCP) using Python in a Kaggle Notebook.
+This assignment focuses on Tool Calling and Model Context Protocol (MCP) using Python and AI models.
 
-Objective
+Objectives
 
 - Understand Tool Calling.
-- Explore the Model Context Protocol (MCP).
-- Run the provided Python notebook.
-- Understand how tools can be used with AI models.
+- Learn about Model Context Protocol (MCP).
+- Explore how AI models interact with external tools.
+- Execute the provided Kaggle notebook.
 
 Technologies Used
 
@@ -179,24 +186,22 @@ Technologies Used
 - Model Context Protocol (MCP)
 - MCP CLI
 
-Environment
+Tasks Completed
 
-- Platform: Kaggle
-- Accelerator: GPU T4 x2
-
-Assignment Work
-
-- Opened and copied the provided Kaggle notebook.
-- Set up the notebook environment.
-- Started executing the notebook cells.
-
-Status
-
-In Progress
+- Set up the Kaggle notebook environment.
+- Executed the provided notebook cells.
+- Explored Tool Calling and Model Context Protocol concepts.
 
 Learning Outcomes
 
-To be updated after completing the assignment.
+- Understood the basics of Tool Calling.
+- Learned about MCP.
+- Explored how tools can be connected with AI models.
+
+Status
+
+Completed
+
 
 
 ``
