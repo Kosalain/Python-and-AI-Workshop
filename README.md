@@ -118,18 +118,19 @@ Files
 
 #Day-03    Retrieval-Augmented Generation (RAG)
 
-Status: Completed
+Overview
 
-Tasks Completed:
+This assignment focuses on understanding Retrieval-Augmented Generation (RAG) using Python and Large Language Models (LLMs).
 
-1. Loaded Qwen LLM.
-2. Explored No-RAG responses and identified missing evidence.
-3. Chunked policy documents and compared chunking methods.
-4. Compared keyword-based and vector-based retrieval using MiniLM.
-5. Compared retrieval results using different TOP_K settings (1 and 2).
-6. Evaluated the impact of additional context on generated answers.
+Objectives
 
-Technologies Used:
+- Understand the RAG workflow.
+- Explore document chunking techniques.
+- Perform keyword-based and vector-based retrieval.
+- Compare retrieval results using different TOP_K values.
+- Understand the importance of relevant context in AI-generated answers.
+
+Technologies Used
 
 - Python
 - Qwen LLM
@@ -138,14 +139,25 @@ Technologies Used:
 - Kaggle Notebook
 - GPU (T4)
 
-Learning Outcomes:
+Tasks Completed
 
-- Understood the RAG workflow.
-- Learned document chunking and information retrieval.
-- Compared keyword and vector similarity search.
-- Understood the importance of relevant evidence and grounding in AI-generated answers.
-- Explored how retrieval settings affect answer qualit
+1. Loaded the Qwen language model.
+2. Explored responses without RAG.
+3. Performed document chunking.
+4. Compared keyword-based and vector-based retrieval.
+5. Tested different TOP_K settings (1 and 2).
+6. Explored the impact of additional context on generated answers.
 
+Learning Outcomes
+
+- Understood the basic RAG pipeline.
+- Learned document chunking and retrieval.
+- Compared keyword and vector search.
+- Understood how relevant evidence helps improve grounded AI responses.
+
+Status
+
+Completed
 
 #Day-04    Tool Calling & Model Context Protocol (MCP)
 
