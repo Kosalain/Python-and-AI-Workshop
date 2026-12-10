@@ -147,6 +147,44 @@ Learning Outcomes:
 - Explored how retrieval settings affect answer qualit
 
 
+#Day-04    Tool Calling & Model Context Protocol (MCP)
+
+Overview
+
+This assignment is based on Tool Calling and Model Context Protocol (MCP) using Python in a Kaggle Notebook.
+
+Objective
+
+- Understand Tool Calling.
+- Explore the Model Context Protocol (MCP).
+- Run the provided Python notebook.
+- Understand how tools can be used with AI models.
+
+Technologies Used
+
+- Python
+- Kaggle Notebook
+- Model Context Protocol (MCP)
+- MCP CLI
+
+Environment
+
+- Platform: Kaggle
+- Accelerator: GPU T4 x2
+
+Assignment Work
+
+- Opened and copied the provided Kaggle notebook.
+- Set up the notebook environment.
+- Started executing the notebook cells.
+
+Status
+
+In Progress
+
+Learning Outcomes
+
+To be updated after completing the assignment.
 
 
 ``
